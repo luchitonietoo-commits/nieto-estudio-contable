@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIETO Estudio Contable | Asesoramiento Contable e Impositivo</title>
+  
+  <!-- Meta etiquetas SEO y Open Graph -->
+  <meta name="description" content="Asesoramiento contable, impositivo y laboral en Villa Carlos Paz, Córdoba. Soluciones claras para Monotributo, Responsables Inscriptos, Empresas, Constitución de Sociedades y Liquidación de Sueldos." />
+  <meta name="keywords" content="NIETO Estudio Contable, Cintia Julieta Nieto, contadora Villa Carlos Paz, monotributo, responsable inscripto, impuestos, ARCA, liquidación de sueldos, constitución de sociedades, Córdoba" />
+  <meta name="author" content="NIETO Estudio Contable" />
+  <meta property="og:title" content="NIETO Estudio Contable | Tus números en orden. Tu negocio en crecimiento." />
+  <meta property="og:description" content="Soluciones contables claras, ágiles y personalizadas para profesionales, emprendedores y empresas en Villa Carlos Paz." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tipografías Google Fonts: Plus Jakarta Sans (Títulos) e Inter (Cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Configuración personalizada de Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#071327',
+              900: '#0B1D3A',
+              800: '#0F2547',
+              700: '#183663',
+            },
+            brandOrange: {
+              500: '#FF6B2B',
+              600: '#F97316',
+              700: '#EA580C',
+            },
+            brandSky: {
+              400: '#38BDF8',
+              500: '#0EA5E9',
+              100: '#E0F2FE',
+              50: '#F0F9FF',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(11, 29, 58, 0.08)',
+            'orange-glow': '0 10px 25px -5px rgba(255, 107, 43, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Estilos base y utilidades de animación */
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Patrón de puntos geométricos modernos */
+    .bg-dot-pattern {
+      background-image: radial-gradient(#38BDF8 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+    }
+
+    .bg-dot-pattern-dark {
+      background-image: radial-gradient(rgba(56, 189, 248, 0.25) 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+
+    /* Animaciones suaves de entrada al hacer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulso suave para el botón flotante de WhatsApp */
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.7;
+      }
+      70% {
+        transform: scale(1.25);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1.25);
+        opacity: 0;
+      }
+    }
+
+    .whatsapp-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #25D366;
+      z-index: -1;
+      animation: pulse-ring 2.2s infinite;
+    }
+
+    /* Enlace activo en navbar */
+    .nav-link.active-link {
+      color: #FF6B2B;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandSky-400 selection:text-navy-900">
+
+  <!-- =========================================================
+       NAVBAR (MENÚ DE NAVEGACIÓN FIJO CON GLASSMORPHISM)
+  ========================================================= -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/85 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo moderno geométrico -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative w-10 h-10 rounded-xl bg-navy-900 flex items-center justify-center shadow-sm group-hover:bg-navy-800 transition-colors">
+            <span class="w-4 h-4 rounded-sm bg-brandSky-400 rotate-12 transition-transform group-hover:rotate-45"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-brandOrange-500 absolute -top-1 -right-1 border-2 border-white"></span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-navy-900 text-base sm:text-lg tracking-tight leading-none">
+              NIETO
+            </span>
+            <span class="text-[11px] font-medium text-brandSky-500 uppercase tracking-wider mt-1">
+              Estudio Contable
+            </span>
+          </div>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
+          <a href="#inicio" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Inicio</a>
+          <a href="#servicios" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Servicios</a>
+          <a href="#sobre-nosotros" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Sobre Nosotros</a>
+          <a href="#beneficios" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">¿Por qué elegirnos?</a>
+          <a href="#contacto" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Contacto</a>
+        </nav>
+
+        <!-- Botón CTA WhatsApp Desktop -->
+        <div class="hidden md:flex items-center">
+          <a 
+            href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20contable" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-orange-glow transition-all duration-200 hover:-translate-y-0.5"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Botón Menú Hamburguesa Móvil -->
+        <button 
+          id="mobile-menu-btn" 
+          type="button" 
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          class="md:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 focus:outline-none transition-colors"
+        >
+          <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+          <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 shadow-xl">
+      <nav class="flex flex-col space-y-2" aria-label="Navegación móvil">
+        <a href="#inicio" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brandSky-50 hover:text-navy-900 transition-colors">Inicio</a>
+        <a href="#servicios" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brandSky-50 hover:text-navy-900 transition-colors">Servicios</a>
+        <a href="#sobre-nosotros" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brandSky-50 hover:text-navy-900 transition-colors">Sobre Nosotros</a>
+        <a href="#beneficios" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brandSky-50 hover:text-navy-900 transition-colors">¿Por qué elegirnos?</a>
+        <a href="#contacto" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brandSky-50 hover:text-navy-900 transition-colors">Contacto</a>
+        <div class="pt-3">
+          <a 
+            href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20contable" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="w-full flex items-center justify-center gap-2 bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-semibold text-base px-5 py-3.5 rounded-xl shadow-orange-glow transition-all"
+          >
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <span>Contactanos por WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (INICIO)
+    ========================================================= -->
+    <section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white">
+      <!-- Elementos gráficos decorativos de fondo -->
+      <div class="absolute top-24 right-0 w-96 h-96 bg-brandSky-400/10 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+      <div class="absolute bottom-10 left-0 w-72 h-72 bg-brandOrange-500/10 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+      <div class="hidden lg:block absolute top-32 right-12 w-40 h-40 bg-dot-pattern opacity-40 -z-10"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Columna de Contenido (7 columnas en desktop) -->
+          <div class="lg:col-span-7 space-y-7 reveal active">
+            <!-- Badge superior celeste -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brandSky-50 border border-brandSky-100 text-brandSky-500 font-semibold text-xs sm:text-sm">
+              <span class="w-2 h-2 rounded-full bg-brandSky-500 animate-pulse"></span>
+              <span>Asesoramiento Contable e Impositivo Integral</span>
+            </div>
+
+            <!-- Título Principal H1 -->
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-navy-900 tracking-tight leading-[1.12]">
+              Tus números en orden.<br />
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy-900 via-brandSky-500 to-brandOrange-500">
+                Tu negocio en crecimiento.
+              </span>
+            </h1>
+
+            <!-- Frase corta y directa de valor -->
+            <p class="text-lg sm:text-xl text-slate-600 max-w-2xl leading-relaxed font-normal">
+              Te acompañamos con soluciones contables claras, ágiles y a medida para que te enfoques en hacer crecer tu proyecto sin preocuparte por los vencimientos.
+            </p>
+
+            <!-- Botones de Acción -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20contable" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-3 bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-semibold text-base px-7 py-4 rounded-2xl shadow-orange-glow transition-all duration-200 hover:-translate-y-0.5"
+              >
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Contactanos por WhatsApp</span>
+              </a>
+
+              <a 
+                href="#servicios" 
+                class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-navy-900 border border-slate-200 hover:border-navy-900/30 font-semibold text-base px-7 py-4 rounded-2xl transition-all duration-200"
+              >
+                <span>Ver servicios</span>
+                <i data-lucide="arrow-down-right" class="w-5 h-5 text-brandSky-500"></i>
+              </a>
+            </div>
+
+            <!-- Etiquetas rápidas de modalidad -->
+            <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-500">
+              <div class="flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brandSky-500"></i>
+                <span>Atención presencial y 100% online</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-brandSky-500"></i>
+                <span>Sin tecnicismos innecesarios</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Visual / Fotografía (5 columnas en desktop) -->
+          <div class="lg:col-span-5 relative reveal active">
+            <!-- Marco decorativo detrás de la imagen -->
+            <div class="absolute -inset-3 bg-gradient-to-tr from-navy-900 via-brandSky-400 to-brandOrange-500 rounded-3xl opacity-15 blur-lg"></div>
+            
+            <div class="relative rounded-3xl overflow-hidden bg-navy-900 shadow-2xl border-4 border-white">
+              <img 
+                src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80" 
+                alt="Asesoramiento financiero y planificación contable moderna" 
+                class="w-full h-[380px] sm:h-[440px] object-cover object-center opacity-95 hover:scale-105 transition-transform duration-700"
+                onerror="this.src='https://placehold.co/800x900/0B1D3A/38BDF8?text=Asesoramiento+Contable'"
+              />
+              <!-- Overlay sutil en base -->
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent"></div>
+              
+              <!-- Tarjeta flotante visual (sin métricas falsas) -->
+              <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-slate-100 flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-brandSky-50 text-brandSky-500 flex items-center justify-center shrink-0">
+                  <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <p class="font-display font-bold text-navy-900 text-sm">Gestión al día y sin sorpresas</p>
+                  <p class="text-xs text-slate-500 mt-0.5">Planificación fiscal clara para cada etapa de tu actividad.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Detalle geométrico flotante superior -->
+            <div class="hidden sm:flex absolute -top-5 -left-5 bg-navy-900 text-white px-4 py-3 rounded-2xl shadow-xl items-center gap-2.5 border border-navy-700">
+              <span class="w-3 h-3 rounded-full bg-brandOrange-500"></span>
+              <span class="text-xs font-semibold tracking-wide">Enfoque Preventivo</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN SERVICIOS
+    ========================================================= -->
+    <section id="servicios" class="py-20 lg:py-28 bg-slate-50 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Encabezado de sección -->
+        <div class="max-w-3xl mx-auto text-center mb-12 reveal">
+          <span class="inline-block text-brandSky-500 font-semibold text-sm uppercase tracking-wider mb-2">
+            Nuestros Servicios
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 tracking-tight">
+            Soluciones contables claras
+          </h2>
+          <p class="mt-4 text-slate-600 text-base sm:text-lg">
+            Elegí el área en la que necesitás respaldo y escribinos directo para recibir asesoramiento a medida.
+          </p>
+        </div>
+
+        <!-- Filtro rápido por perfil (6 botones) -->
+        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 reveal" role="tablist" aria-label="Filtrar servicios por perfil">
+          <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-navy-900 text-white shadow-sm transition-all">
+            Todos los servicios
+          </button>
+          <button type="button" data-filter="emprendedores" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:text-navy-900 border border-slate-200 transition-all">
+            Emprendedores y Autónomos
+          </button>
+          <button type="button" data-filter="pymes" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:text-navy-900 border border-slate-200 transition-all">
+            Pymes y empresas
+          </button>
+          <button type="button" data-filter="sociedades" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:text-navy-900 border border-slate-200 transition-all">
+            Sociedades
+          </button>
+          <button type="button" data-filter="certificaciones" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:text-navy-900 border border-slate-200 transition-all">
+            Certificaciones
+          </button>
+          <button type="button" data-filter="tramites" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-600 hover:text-navy-900 border border-slate-200 transition-all">
+            Trámites ARCA - IPJ - RENTAS
+          </button>
+        </div>
+
+        <!-- Grilla de 7 Tarjetas de Servicios -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          
+          <!-- 1. Impuestos -->
+          <article data-category="emprendedores pymes tramites" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="landmark" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Impuestos
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Liquidación y planificación impositiva para personas y empresas ante ARCA (ex AFIP) y rentas provinciales.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20Impuestos" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Monotributo -->
+          <article data-category="emprendedores tramites" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="receipt" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Monotributo
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Altas, bajas, recategorizaciones, facturación electrónica y seguimiento mensual para que trabajes al día.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20el%20servicio%20de%20Monotributo" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Contabilidad y balances -->
+          <article data-category="pymes sociedades" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="book-open-check" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Contabilidad y balances
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Registraciones contables, estados contables anuales y balances certificados.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20Contabilidad%20y%20balances" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Sueldos y cargas sociales -->
+          <article data-category="pymes sociedades tramites" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="users" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Sueldos y cargas sociales
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Liquidación de haberes, recibos, libros de sueldos y F.931.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20Sueldos%20y%20cargas%20sociales" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Constitución de sociedades -->
+          <article data-category="sociedades tramites" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="briefcase" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Constitución de sociedades
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Armado e inscripción de S.A., S.R.L., S.A.S. y reformas estatutarias ante IPJ.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20Constituci%C3%B3n%20de%20sociedades" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Asesoramiento financiero y empresarial -->
+          <article data-category="emprendedores pymes sociedades" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="trending-up" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Asesoramiento financiero y empresarial
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Planificación, análisis de costos, flujo de fondos y acompañamiento para la toma de decisiones.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20Asesoramiento%20financiero%20y%20empresarial" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Certificaciones y trámites contables -->
+          <article data-category="certificaciones tramites" class="service-card reveal group bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-brandSky-400 shadow-soft hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brandSky-50 text-brandSky-500 group-hover:bg-navy-900 group-hover:text-brandSky-400 flex items-center justify-center mb-6 transition-colors duration-300">
+                <i data-lucide="file-badge-2" class="w-7 h-7 transition-transform duration-300 group-hover:scale-110"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                Certificaciones y trámites contables
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                Certificaciones de ingresos, origen lícito de fondos, manifestaciones de bienes y gestiones ante organismos.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <a 
+                href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20consultar%20por%20Certificaciones%20y%20tr%C3%A1mites%20contables" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-900 group-hover:text-brandOrange-500 transition-colors"
+              >
+                <span>Consultar por este servicio</span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-brandOrange-500 group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN SOBRE NOSOTROS (EDITORIAL MODERNO, SIN FOTO)
+    ========================================================= -->
+    <section id="sobre-nosotros" class="py-20 lg:py-28 bg-white relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-72 h-72 bg-brandSky-50 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Texto principal de presentación -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <span class="inline-block text-brandSky-500 font-semibold text-sm uppercase tracking-wider">
+              Sobre Nosotros
+            </span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight leading-tight">
+              Cercanía, orden y respaldo real para tu actividad
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+              En <strong class="text-navy-900">NIETO Estudio Contable</strong>, liderado por la contadora <strong class="text-navy-900">Cintia Julieta Nieto</strong> (MP: 10-21109-0 - CPCE - CBA), acompañamos a emprendedores, profesionales y empresas con una mirada práctica y actualizada.
+            </p>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Creemos que la contabilidad no tiene por qué ser complicada ni distante: nuestro foco es traducir tus obligaciones fiscales en decisiones claras para que trabajes con tranquilidad todo el año.
+            </p>
+
+            <div class="pt-2 flex flex-wrap items-center gap-4">
+              <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-navy-900">
+                <i data-lucide="award" class="w-4 h-4 text-brandSky-500"></i>
+                <span>MP: 10-21109-0 - CPCE - CBA</span>
+              </div>
+              <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-navy-900">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brandOrange-500"></i>
+                <span>Villa Carlos Paz, Córdoba</span>
+              </div>
+              <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-navy-900">
+                <i data-lucide="clock" class="w-4 h-4 text-brandSky-500"></i>
+                <span>Lunes a viernes • 8:00 a 19:00 hs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tarjeta visual editorial de pilares (sin hueco de foto) -->
+          <div class="lg:col-span-5 reveal">
+            <div class="bg-navy-900 text-white rounded-3xl p-8 sm:p-9 shadow-xl relative overflow-hidden">
+              <div class="absolute -top-12 -right-12 w-44 h-44 bg-brandSky-400/15 rounded-full blur-2xl pointer-events-none"></div>
+              <div class="relative z-10 space-y-6">
+                <div class="flex items-center gap-3 pb-4 border-b border-white/10">
+                  <div class="w-11 h-11 rounded-2xl bg-brandOrange-500/20 text-brandOrange-500 flex items-center justify-center">
+                    <i data-lucide="compass" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-bold text-lg text-white">Nuestro Enfoque</h3>
+                    <p class="text-xs text-slate-300">Acompañamiento cercano y transparente</p>
+                  </div>
+                </div>
+
+                <ul class="space-y-4 text-sm">
+                  <li class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brandSky-400/20 text-brandSky-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                    </span>
+                    <div>
+                      <strong class="block text-white font-semibold">Comunicación simple y directa</strong>
+                      <span class="text-slate-300 text-xs">Respuestas claras por WhatsApp, correo o reunión.</span>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brandSky-400/20 text-brandSky-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                    </span>
+                    <div>
+                      <strong class="block text-white font-semibold">Prevención y orden fiscal</strong>
+                      <span class="text-slate-300 text-xs">Control mensual de vencimientos y planificación impositiva.</span>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brandSky-400/20 text-brandSky-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                    </span>
+                    <div>
+                      <strong class="block text-white font-semibold">Atención presencial y digital</strong>
+                      <span class="text-slate-300 text-xs">Comodidad para gestionar tu estudio estés donde estés.</span>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="pt-3">
+                  <a 
+                    href="https://wa.me/5493541554429?text=Hola%20Cintia%2C%20quisiera%20hacer%20una%20consulta%20para%20mi%20actividad" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-navy-900 font-semibold text-sm px-5 py-3.5 rounded-xl transition-colors"
+                  >
+                    <i data-lucide="message-circle" class="w-4 h-4 text-brandOrange-500"></i>
+                    <span>Conversemos por WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN ¿POR QUÉ ELEGIRNOS? (FONDO AZUL OSCURO)
+    ========================================================= -->
+    <section id="beneficios" class="py-20 lg:py-28 bg-navy-900 text-white relative overflow-hidden">
+      <!-- Detalles visuales de fondo -->
+      <div class="absolute inset-0 bg-dot-pattern-dark opacity-40 pointer-events-none"></div>
+      <div class="absolute -top-24 right-10 w-80 h-80 bg-brandSky-500/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 left-10 w-80 h-80 bg-brandOrange-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <!-- Encabezado -->
+        <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+          <span class="inline-block text-brandOrange-500 font-semibold text-sm uppercase tracking-wider mb-2">
+            Nuestra forma de trabajar
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight">
+            ¿Por qué elegirnos?
+          </h2>
+          <p class="mt-4 text-slate-300 text-base sm:text-lg">
+            Combinamos rigor técnico con cercanía humana para darte tranquilidad real todos los meses.
+          </p>
+        </div>
+
+        <!-- 4 Bloques de Beneficios -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+          
+          <!-- Beneficio 1 -->
+          <div class="reveal bg-navy-800/80 backdrop-blur-sm border border-white/10 hover:border-brandSky-400/60 rounded-3xl p-7 transition-all duration-300 hover:-translate-y-1.5">
+            <div class="w-12 h-12 rounded-2xl bg-brandOrange-500/15 text-brandOrange-500 flex items-center justify-center mb-6">
+              <i data-lucide="user-round-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">
+              Atención personalizada
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Hablás directamente con tu contadora, sin intermediarios ni respuestas automáticas.
+            </p>
+          </div>
+
+          <!-- Beneficio 2 -->
+          <div class="reveal bg-navy-800/80 backdrop-blur-sm border border-white/10 hover:border-brandSky-400/60 rounded-3xl p-7 transition-all duration-300 hover:-translate-y-1.5">
+            <div class="w-12 h-12 rounded-2xl bg-brandSky-400/15 text-brandSky-400 flex items-center justify-center mb-6">
+              <i data-lucide="award" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">
+              Asesoramiento profesional
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Criterio técnico actualizado para cuidar tu rentabilidad y cumplir en tiempo y forma.
+            </p>
+          </div>
+
+          <!-- Beneficio 3 -->
+          <div class="reveal bg-navy-800/80 backdrop-blur-sm border border-white/10 hover:border-brandSky-400/60 rounded-3xl p-7 transition-all duration-300 hover:-translate-y-1.5">
+            <div class="w-12 h-12 rounded-2xl bg-brandOrange-500/15 text-brandOrange-500 flex items-center justify-center mb-6">
+              <i data-lucide="sliders-horizontal" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">
+              Soluciones adaptadas a cada cliente
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Estrategias pensadas según la etapa y el tamaño real de tu actividad.
+            </p>
+          </div>
+
+          <!-- Beneficio 4 -->
+          <div class="reveal bg-navy-800/80 backdrop-blur-sm border border-white/10 hover:border-brandSky-400/60 rounded-3xl p-7 transition-all duration-300 hover:-translate-y-1.5">
+            <div class="w-12 h-12 rounded-2xl bg-brandSky-400/15 text-brandSky-400 flex items-center justify-center mb-6">
+              <i data-lucide="calendar-check-2" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">
+              Acompañamiento permanente
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Seguimiento continuo durante todo el año, no solo al momento de los vencimientos.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN CONTACTO Y UBICACIÓN
+    ========================================================= -->
+    <section id="contacto" class="py-20 lg:py-28 bg-slate-50 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Encabezado -->
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="inline-block text-brandSky-500 font-semibold text-sm uppercase tracking-wider mb-2">
+            Contacto
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 tracking-tight">
+            Hablemos sobre tu proyecto
+          </h2>
+          <p class="mt-4 text-slate-600 text-base sm:text-lg">
+            Escribinos por WhatsApp o completá una consulta rápida. Respondemos a la brevedad.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          
+          <!-- Tarjeta Principal de Contacto Directo (5 columnas) -->
+          <div class="lg:col-span-5 reveal">
+            <div class="h-full bg-navy-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute -bottom-16 -right-16 w-56 h-56 bg-brandSky-400/15 rounded-full blur-2xl pointer-events-none"></div>
+              
+              <div>
+                <h3 class="font-display font-bold text-2xl text-white mb-2">
+                  Canales directos
+                </h3>
+                <p class="text-slate-300 text-sm mb-8">
+                  Coordiná una reunión presencial o virtual de forma simple.
+                </p>
+
+                <!-- Botón grande WhatsApp -->
+                <a 
+                  href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20contable" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="w-full flex items-center justify-center gap-3 bg-brandOrange-500 hover:bg-brandOrange-600 text-white font-bold text-base px-6 py-4 rounded-2xl shadow-orange-glow transition-all duration-200 hover:-translate-y-0.5 mb-8"
+                >
+                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                  <span>Escribinos por WhatsApp</span>
+                </a>
+
+                <!-- Lista de datos reales -->
+                <ul class="space-y-5 text-sm">
+                  <li class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 text-brandSky-400 flex items-center justify-center shrink-0">
+                      <i data-lucide="phone" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <span class="block text-xs text-slate-400 uppercase tracking-wider">Teléfono / WhatsApp</span>
+                      <a href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20contable" target="_blank" rel="noopener noreferrer" class="font-medium text-white hover:text-brandSky-400 transition-colors mt-0.5 block">
+                        3541 554429
+                      </a>
+                    </div>
+                  </li>
+
+                  <li class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 text-brandSky-400 flex items-center justify-center shrink-0">
+                      <i data-lucide="mail" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <span class="block text-xs text-slate-400 uppercase tracking-wider">Correo electrónico</span>
+                      <a href="mailto:Nietoestudiocontable@gmail.com" class="font-medium text-white hover:text-brandSky-400 transition-colors mt-0.5 block break-all">
+                        Nietoestudiocontable@gmail.com
+                      </a>
+                    </div>
+                  </li>
+
+                  <li class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 text-brandSky-400 flex items-center justify-center shrink-0">
+                      <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <span class="block text-xs text-slate-400 uppercase tracking-wider">Dirección del Estudio</span>
+                      <span class="font-medium text-white mt-0.5 block">José Ingenieros 60, Villa Carlos Paz, Córdoba</span>
+                    </div>
+                  </li>
+
+                  <li class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 text-brandSky-400 flex items-center justify-center shrink-0">
+                      <i data-lucide="clock" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <span class="block text-xs text-slate-400 uppercase tracking-wider">Horarios de atención</span>
+                      <span class="font-medium text-white mt-0.5 block">Lunes a viernes de 8:00 a 19:00 hs</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-white/10">
+                <a 
+                  href="https://maps.app.goo.gl/9UcMYt4s2bHEAjVf7?g_st=ic" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 text-sm font-semibold text-brandSky-400 hover:text-white transition-colors"
+                >
+                  <i data-lucide="navigation" class="w-4 h-4"></i>
+                  <span>Cómo llegar / Ver en Google Maps</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Consulta rápida + Google Maps (7 columnas) -->
+          <div class="lg:col-span-7 flex flex-col gap-6 reveal">
+            
+            <!-- Generador rápido de consulta por WhatsApp -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-soft">
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-1">
+                Prepará tu consulta en segundos
+              </h3>
+              <p class="text-slate-500 text-sm mb-5">
+                Completá estos datos y abrimos tu mensaje listo en WhatsApp.
+              </p>
+
+              <form id="whatsapp-quick-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="client-name" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-1.5">Tu nombre</label>
+                  <input 
+                    type="text" 
+                    id="client-name" 
+                    placeholder="Ej: Martín Pérez" 
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-brandSky-500 focus:bg-white transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="client-service" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-1.5">Motivo de consulta</label>
+                  <select 
+                    id="client-service" 
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-brandSky-500 focus:bg-white transition-colors"
+                  >
+                    <option value="Impuestos">Impuestos</option>
+                    <option value="Monotributo">Monotributo</option>
+                    <option value="Contabilidad y balances">Contabilidad y balances</option>
+                    <option value="Sueldos y cargas sociales">Sueldos y cargas sociales</option>
+                    <option value="Constitución de sociedades">Constitución de sociedades</option>
+                    <option value="Asesoramiento financiero y empresarial">Asesoramiento financiero y empresarial</option>
+                    <option value="Certificaciones y trámites contables">Certificaciones y trámites contables</option>
+                    <option value="Otra consulta">Otra consulta</option>
+                  </select>
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label for="client-message" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-1.5">Mensaje breve (opcional)</label>
+                  <input 
+                    type="text" 
+                    id="client-message" 
+                    placeholder="Contanos brevemente en qué podemos ayudarte..." 
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-brandSky-500 focus:bg-white transition-colors"
+                  />
+                </div>
+
+                <div class="sm:col-span-2 pt-1">
+                  <button 
+                    type="submit" 
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-all"
+                  >
+                    <i data-lucide="send" class="w-4 h-4 text-brandOrange-500"></i>
+                    <span>Enviar consulta por WhatsApp</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Mapa de Google Maps embebido -->
+            <div class="bg-white rounded-3xl p-3 border border-slate-200/80 shadow-soft flex-1 flex flex-col">
+              <div class="relative w-full h-64 sm:h-72 rounded-2xl overflow-hidden bg-slate-100">
+                <iframe 
+                  title="Ubicación de NIETO Estudio Contable - José Ingenieros 60, Villa Carlos Paz"
+                  src="https://maps.google.com/maps?q=Jos%C3%A9%20Ingenieros%2060,%20Villa%20Carlos%20Paz,%20C%C3%B3rdoba&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                  class="w-full h-full border-0"
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+              <div class="px-3 pt-2.5 pb-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                <span>José Ingenieros 60, Villa Carlos Paz, Córdoba</span>
+                <a 
+                  href="https://maps.app.goo.gl/9UcMYt4s2bHEAjVf7?g_st=ic" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="font-semibold text-brandSky-500 hover:text-brandOrange-500 transition-colors"
+                >
+                  Ver en Google Maps →
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="bg-navy-950 text-slate-400 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        
+        <!-- Marca -->
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-navy-800 border border-white/10 flex items-center justify-center">
+            <span class="w-3.5 h-3.5 rounded-sm bg-brandSky-400 rotate-12"></span>
+          </div>
+          <div>
+            <span class="font-display font-bold text-white text-base block">NIETO Estudio Contable</span>
+            <span class="text-xs text-slate-400">Cintia Julieta Nieto • MP: 10-21109-0 - CPCE - CBA • Villa Carlos Paz, Córdoba</span>
+          </div>
+        </div>
+
+        <!-- Enlaces rápidos -->
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="#inicio" class="hover:text-white transition-colors">Inicio</a>
+          <a href="#servicios" class="hover:text-white transition-colors">Servicios</a>
+          <a href="#sobre-nosotros" class="hover:text-white transition-colors">Sobre Nosotros</a>
+          <a href="#beneficios" class="hover:text-white transition-colors">¿Por qué elegirnos?</a>
+          <a href="#contacto" class="hover:text-white transition-colors">Contacto</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© <span id="current-year"></span> NIETO Estudio Contable. Todos los derechos reservados.</p>
+        <p>MP: 10-21109-0 - CPCE - CBA • José Ingenieros 60, Villa Carlos Paz</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTÓN FLOTANTE DE WHATSAPP
+  ========================================================= -->
+  <a 
+    href="https://wa.me/5493541554429?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20contable" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+    class="whatsapp-pulse fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl flex items-center justify-center transition-transform duration-200 hover:scale-110"
+  >
+    <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
+  </a>
+
+  <!-- =========================================================
+       SCRIPTS DE INTERACTIVIDAD Y ANIMACIÓN
+  ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Inicializar íconos de Lucide
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      // 2. Año dinámico en footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 3. Menú móvil (Hamburguesa)
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden');
+        iconClose.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+      }
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) {
+            toggleMobileMenu();
+          }
+        });
+      });
+
+      // 4. Filtro interactivo de tarjetas de servicios (múltiples categorías por espacio)
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const serviceCards = document.querySelectorAll('.service-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Actualizar estado visual de los botones
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+            b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+          });
+          btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+          btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          serviceCards.forEach(card => {
+            const rawCategories = card.getAttribute('data-category') || '';
+            const categoriesList = rawCategories.trim().split(/\s+/);
+            if (filterValue === 'all' || categoriesList.includes(filterValue)) {
+              card.classList.remove('hidden');
+              setTimeout(() => card.classList.add('active'), 20);
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 5. Formulario rápido que arma el enlace a WhatsApp
+      const whatsappForm = document.getElementById('whatsapp-quick-form');
+      if (whatsappForm) {
+        whatsappForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('client-name').value.trim();
+          const service = document.getElementById('client-service').value;
+          const message = document.getElementById('client-message').value.trim();
+
+          // Número real de WhatsApp de NIETO Estudio Contable
+          const phoneNumber = '5493541554429';
+
+          let composedText = 'Hola, ';
+          if (name) {
+            composedText += `soy ${name}. `;
+          }
+          composedText += `Quisiera hacer una consulta sobre: *${service}*.`;
+          if (message) {
+            composedText += ` ${message}`;
+          }
+
+          const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(composedText)}`;
+          window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // 6. Animaciones suaves al hacer scroll (Intersection Observer)
+      const revealElements = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      // 7. Resaltado de sección activa en la barra de navegación
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      window.addEventListener('scroll', () => {
+        let currentId = '';
+        const scrollPosition = window.scrollY + 140;
+
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+            currentId = section.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach(link => {
+          link.classList.remove('active-link');
+          if (link.getAttribute('href') === `#${currentId}`) {
+            link.classList.add('active-link');
+          }
+        });
+      }, { passive: true });
+    });
+  </script>
+</body>
+</html>
